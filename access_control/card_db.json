@@ -1,0 +1,23 @@
+{
+  "A1B2C3D4E5": {
+    "owner": "Nguyen Van A",
+    "level": "EMPLOYEE",
+    "active": true,
+    "issued": "2024-01-15",
+    "expires": "2026-12-31"
+  },
+  "DEADBEEF01": {
+    "owner": "Tran Thi B",
+    "level": "ADMIN",
+    "active": true,
+    "issued": "2024-01-15",
+    "expires": "2026-12-31"
+  },
+  "CAFEBABE02": {
+    "owner": "Le Van C",
+    "level": "GUEST",
+    "active": true,
+    "issued": "2025-03-01",
+    "expires": "2025-09-01"
+  }
+}
